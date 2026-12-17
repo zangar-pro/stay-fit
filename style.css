@@ -43,3 +43,18 @@ button.primary{font-weight:800}.bar{height:8px}.bar>i{transition:width .3s ease}
 .award.locked .medal{filter:none;opacity:.75}.award .muted{margin:4px 0}.award small{font-size:11px}
 @keyframes focusIn{from{opacity:.65;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Compact mobile navigation and plan controls */
+.shell{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+.nav{margin:auto;max-width:580px;bottom:calc(8px + env(safe-area-inset-bottom));width:96%;padding:6px;gap:2px;border:1px solid var(--line);border-radius:24px;box-shadow:0 8px 28px #0003}
+.nav button{min-width:0;padding:8px 0;font-size:clamp(9px,2.75vw,12px);border-radius:18px}
+.nav button.active,.pace button[aria-pressed=true]{background:var(--accent);color:var(--accentInk)}
+.trophy{font-size:11px;padding:9px;border-radius:20px}
+.pace{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:12px 0}
+.pace button{min-height:44px;font-size:14px}
+.coach,.hero{background:linear-gradient(125deg,color-mix(in srgb,var(--accent) 10%,var(--panel)),var(--panel) 80%)}
+.why{display:block;margin-top:4px;color:var(--muted)}
+.line.row>div{overflow-wrap:anywhere;min-width:0}
+.line.row>b{white-space:nowrap}
+.card details summary{padding:14px 0 4px;color:var(--accent);font-size:14px}
+@media(max-width:360px){.top{flex-wrap:wrap}.status{font-size:9px}.trophy{padding:6px}}
